@@ -1,0 +1,8 @@
+/* TEAM */
+Made by: The Plane Mode Team
+Contact: support@planemode.app
+
+/* SITE */
+Standards: HTML5, CSS3
+Components: Astro, MDX
+Fonts: Bricolage Grotesque, Inter (self-hosted via Fontsource)
